@@ -1,0 +1,20 @@
+14093322, Rumba, 01-04-2021, hunn, Kåre Rundkast, 50001213, 41231121
+14093323, Samba, 01-04-2021, hann, Kazimirs Hunder AS, 50001213, 41231121
+14093324, Paso, 01-04-2021, hann, Kazimirs Hunder AS, 50001213, 41231121
+12137789, Laika, 13-12-2020, hunn, Ola Olsen, -1, -1
+24789922, Prins, 3-1-2018, hann, Svein Sveinsen, 50001213, 41231121
+34789213, Eftihia, 7-7-2016, hunn, Aud Ordfører, 40001213, 41231121
+84789213, Pythia, 7-7-2016, hunn, Kåre Rundkast, 40001212, 41231121
+31780011, King, 2-2-2017, hann, Arne Kongshaug, -1, -1
+41231121, Skott, 3-1-2015, hann, Kari Dale, 09132310, 09132310
+09112311, Peik, 09-14-2010, hann, Peikko Kekkonen, -1, -1
+09132310, Kekka, 09-14-2010, hunn, Peikko Kekkonen, -1, -1
+50001213, Simba, 29-11-2013, hunn, Åsen Hundeoppdrett, 44110011, 13421121
+50001214, Lambda, 29-11-2013, hann, Åsen Hundeoppdrett, 44110011, 13421121
+50001215, Beta, 29-11-2013, hunn, Åsen Hundeoppdrett, 44110011, 13421121
+50001216, Epsilon, 29-11-2013, hann, Åsen Hundeoppdrett, 44110011, 13421121
+13421121, Passopp, 10-11-2010, hann, Åsen Hundeoppdrett, 00912211, 10001231
+44110011, Laika, 09-11-2008, hunn, Åsen Hundeoppdrett, -1, -1
+00912211, Zina, 10-05-2004, hunn, Randi Hundvåg, -1, -1
+10001231, Bingo, 05-11-2002, hann, Erik Våghals, -1, -1
+12345678, Kaisa, 20-02-2020, hunn, Jaon, -1, -1
