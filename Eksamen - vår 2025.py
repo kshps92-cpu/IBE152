@@ -143,8 +143,9 @@ def lagre_målinger():
 
 
 ###
-
+print('Welcome to Program!')
 while kommando:
+    
     kommando = (input(prompt).lower().replace(' ',''))
     nåtid = time()
 
